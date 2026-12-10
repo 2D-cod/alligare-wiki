@@ -1,14 +1,22 @@
 # Wiki Index
 
 > Catálogo. Toda página listada com uma linha. Leia este arquivo primeiro.
-> Last updated: 2026-11-23 | Total pages: 23
+> Last updated: 2026-12-10 | Total pages: 38
 
 ## Entities
+- [[cliente-karine]] - Cliente Karine: o que falta para entregar em 28/11 (tela do cinema, cenários de automação, rede UniFi, som da sala, teste dos inversores)
+- [[cliente-cristiano-ayres]] - Cliente Cristiano Ayres: proposta de segurança Inteligente + Face ID, R$ 162 mil até 28/11/2026, escopo, custos e pendências
 - [[alligare]] - Alligare: Integradora de infraestrutura de TI, segurança eletrônica e automação . Sócios: Adleniel 45%, Anderson 45%, Jé
 - [[hermes-no-vault]] - Hermes e as conexões do vault: Hermes Agent no desktop do Adleniel, perfil default. Conexões em 2026-11-23:
 - [[paperclip]] - Paperclip: Meta-harness open source para orquestrar agentes como empresa . Roda na porta 3100; instalação por 2 comandos 
 
 ## Concepts
+- [[contrato-social-alligare]] - Contrato social: 1ª alteração (45/45/10, Jéssica com preferenciais sem voto), brechas fechadas na v2 e pendências antes de assinar
+- [[alinhar-antes-de-delegar]] - Fluxo do Matt Pocock aplicado: sabatina, glossário, decisões, sessões curtas e revisão mensal
+- [[energia-continua]] - Energia Contínua: serviço de baterias residenciais, materiais prontos (filme, landing, PDF, YouTube) e regras de comunicação
+- [[business-plan-2027]] - Business Plan 2027: 3 prioridades, camadas de atenção, uso do seguro da van, gatilhos de freio e ritos
+- [[novas-frentes-alligare]] - Novas frentes: chalé/Construtech, China (Arthur), hub EV e monitoramento 24h, cada uma com teste e critério
+- [[propostas-smart-life]] - Propostas Smart Life: Nathalia, Pedro, July, Bia, Rodrigo, Alexsandro (escopo e condições)
 - [[controle-de-acesso-ao-vault]] - Controle de acesso do agente ao vault: Ideia do vídeo : o agente não precisa ver o vault inteiro. Separar notas humanas e notas de IA dentro do mesmo
 - [[guardrails-para-agentes]] - Guardrails para agentes: Agentes de código tendem a ler variáveis de ambiente, apagar pastas ou obedecer instruções escondidas em e-mai
 - [[memoria-interna-com-hooks]] - Memória que evolui com a conversa (hooks): Variante do padrao-llm-wiki para dados internos: em vez de artigos da internet, a fonte são as conversas com o
@@ -19,17 +27,29 @@
 - [[plataforma-condominio-arkt]] - Plataforma Condomínio e parceria ARKT: Objetivo: ser parceira de tecnologia da ARKT  com receita recorrente por empreendimento , SLA e garantias, man
 - [[precificacao-alligare]] - Precificação e regras comerciais: - Propostas em 3 linhas: Premium, Inteligente  e Funcional. Pagamento por etapas da obra . Validade 30 dias.
 - [[segundo-cerebro-4cs]] - Segundo cérebro: os 4 Cs: Estrutura para montar ou auditar um segundo cérebro de IA . Só vimos título, descrição e capítulos do vídeo; o
+- [[agent-skills-6-niveis]] - Agent Skills: um agente com biblioteca de skills, os 6 níveis do vídeo do Factual, segurança e revisão a cada modelo
 - [[skills-como-licoes-codificadas]] - Skills como lições codificadas: Caso: skill de edição de vídeo do Cole. O agente sozinho chega a ~90%; os 10% finais são caros. A skill fecha 
 - [[tres-niveis-vault-ia]] - Três níveis de IA com Obsidian: Obsidian é uma pasta de arquivos .md: legível, local e aceita qualquer software. Isso o torna ideal para IA.
 - [[versionamento-do-vault]] - Versionamento do vault com Git: Cada commit é um ponto de restauração. Antes de um trabalho grande do agente, commit; se ele bagunçar, volta-s
 
+## Conhecimento técnico
+- [[energia]] - Energia: padrão Deye/bateria/solar, regras de telha metálica, cabo CC, string box, erros e checklists de pedido e vistoria
+
 ## Comparisons
+- [[nod-n8n-hermes]] - Nod x n8n x Hermes: Nod não substitui o n8n, concorre com o Hermes; decisão de 2026-11-28
 - [[opcoes-de-memoria-compartilhada]] - Opções de memória compartilhada entre IAs: Resultado de pesquisa web de 2026-11-22 . Nenhuma plataforma funde as memórias nativas de cada assistente; o c
 
 ## Queries
+- [[audio-tv-wiim-arc]] - Áudio da TV para WiiM Amp por cabo de rede: ARC, óptico, VEX não serve, ALLC-E02, telão TB20 + Apple TV
 
 ## Ops
-- [[alligare-skills-planejadas]] - Skills planejadas para a Alligare: Desenho segundo skills-como-licoes-codificadas: SKILL.md curto + scripts + lessons.md.
+- [[reuniao-contabilidade-2026-11-30]] - Onboarding da Agilize Unique (30/11): o que foi prometido, pendências, alertas (PJ, anexo, DIFAL, IBS/CBS) e prazos
+- [[padrao-projeto-asana]] - Template de projeto no Asana: seções 00–10, entrega e aceite, Fora do Escopo e Aditivos, regras e atualização aos sábados
+- [[plano-atualizacao-asana-2026-11]] - Plano de atualização do Asana: diagnóstico de 28/11, prioridades dos 7 projetos e cronograma até 11/12
+- [[cronograma-n8n-hermes]] - Cronograma de 5 semanas (30/11 a 04/01): n8n nos fluxos fixos + Hermes no julgamento, Telegram e WhatsApp
+- [[memoria-claude-para-hermes]] - Ponte de memória: Claude escreve no vault, Obsidian Git envia, Hermes puxa
+- [[youtube-energia-continua]] - Publicação do filme no YouTube: estado, configurações e passos após a verificação
+- [[alligare-skills-planejadas]] - Skills planejadas para a Alligare: proposta, follow-up, tabela de preços, relatório de obra, financeiro, ajuste de materiais e ajuste de orçamento PDF; atualizado em 29/11
 - [[cadencia-semanal]] - Cadência: o que roda sozinho: Tarefas agendadas no Hermes . Regra: nada de relatório longo sem decisão no fim.
 - [[equipe-de-agentes-alligare]] - Equipe de agentes da Alligare (proposta): Inspirada em meta-harness-empresa-de-agentes, mas leve: papéis = skills + tarefas agendadas no próprio Hermes,
 - [[estado-das-ferramentas]] - Estado das ferramentas (inventário): | Ferramenta | Estado | Observação |

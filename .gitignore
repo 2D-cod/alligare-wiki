@@ -3,3 +3,6 @@
 .trash/
 *.bak
 .DS_Store
+
+# Documentos com CPF (não subir ao GitHub)
+Claude outputs/Alligare_1a_Alteracao_Contratual*

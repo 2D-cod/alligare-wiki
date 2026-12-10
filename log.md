@@ -10,3 +10,60 @@
 - Transcritos (STT): Tina Huang (Obsidian em 24 min), Cole Medin (memória com hooks; modelos de decisão x2; skill de edição de vídeo), NetworkChuck (Paperclip), plugin de agentes no Obsidian. Vídeo dos 4 Cs: só metadados.
 - Snapshot do dossiê em raw/articles/dossie-alligare-2026-11.md.
 - Páginas criadas: 23 (ver index.md).
+
+## [2026-11-24] create | Conversa Claude (Cowork): Cristiano, plano 2027, frentes, Smart Life
+- Páginas criadas: cliente-cristiano-ayres, business-plan-2027, novas-frentes-alligare, propostas-smart-life.
+- Página atualizada: precificacao-alligare (condições gerais, garantia, desconto, monitoramento).
+- Finanças pessoais (carro, financiamento) não entraram: pela regra do SCHEMA, ficam só no dossiê.
+- Números de custo/lucro marcados [A VALIDAR]. Lint não rodado (sem Python no PC nesta sessão).
+
+## [2026-11-24] create | Pendências da obra da Karine
+- Página criada: cliente-karine (a partir de áudio do Adleniel; trechos do STT marcados "a confirmar").
+- Lint não rodado.
+
+## [2026-11-28] ingest | Vídeo NetworkChuck sobre o Nod (n8n)
+- Fonte: raw/transcripts/networkchuck-nod.md (STT). Página criada: nod-n8n-hermes.
+
+## [2026-11-28] create | Conversa Claude (Cowork): Energia Contínua, YouTube, n8n + Hermes, memória
+- Páginas criadas: energia-continua, youtube-energia-continua, cronograma-n8n-hermes, memoria-claude-para-hermes.
+- Snapshot da memória do Claude em raw/articles/memoria-claude-2026-11-28.md (sem finanças pessoais, jurídico pessoal e saúde).
+- Lint não rodado (sem Python/terminal no PC nesta sessão).
+
+## [2026-11-28] create | Conversa Claude: Asana, template de projeto, Karine
+- Páginas criadas: padrao-projeto-asana, plano-atualizacao-asana-2026-11, audio-tv-wiim-arc.
+- Página atualizada: cliente-karine (situação em 28/11 e decisão do áudio).
+- Lint não rodado.
+
+## [2026-11-29] ingest | Vídeo do Factual sobre Agent Skills (6 níveis)
+- Fonte: raw/transcripts/factual-agent-skills-6-niveis.md (STT, vídeo enviado pelo Adleniel).
+- Página criada: agent-skills-6-niveis. Página atualizada: alligare-skills-planejadas (decisão de um agente + biblioteca de skills; skills proposta-alligare e followup-cliente-alligare propostas no Claude).
+- Lint não rodado (sem terminal no PC nesta sessão).
+
+## [2026-11-29] update | Nível 2 do vídeo de Agent Skills aplicado
+- O vídeo já estava ingerido (raw/transcripts/factual-agent-skills-6-niveis.md, agent-skills-6-niveis); não foi duplicado.
+- Página atualizada: alligare-skills-planejadas (skills ajuste-materiais-alligare e ajustar-orcamento-pdf propostas no Claude).
+- Lint não rodado (sem terminal no PC nesta sessão).
+
+## [2026-11-29] update | Cronograma n8n + Hermes ligado às skills
+- Página atualizada: cronograma-n8n-hermes (ideia central = um agente + biblioteca de skills; semana 1 com a skill alligare-vault).
+- As notas um-agente-muitas-skills e plano-de-skills não foram gravadas: duplicariam agent-skills-6-niveis e alligare-skills-planejadas, criadas em outra conversa.
+
+## [2026-11-29] create | Skill grilling (Matt Pocock) na pasta skills/
+- Fonte: github.com/mattpocock/skills, commit 255351f, licença MIT. Revisada antes: só texto (SKILL.md), sem scripts.
+- Gravada em skills/grilling/ para o Hermes usar quando `skills.external_dirs` apontar para a pasta skills do vault. No Claude, instalada pelo cartão de skill (versão com descrição em português).
+
+## [2026-11-30] create | Reunião com nova contabilidade
+- Página criada: ops/reuniao-contabilidade-2026-11-30 (contexto da troca, Tactus, estudo tributário, perguntas). Resultado e decisão a preencher após a reunião.
+
+## [2026-11-30] update | Contabilidade Agilize, contrato social e relatórios
+- Atualizada: ops/reuniao-contabilidade-2026-11-30 (onboarding da Agilize Unique, alertas e prazos).
+- Criadas: concepts/contrato-social-alligare (1ª alteração e blindagem v2) e concepts/alinhar-antes-de-delegar (fluxo do Matt Pocock).
+- Fontes em raw/articles: relatórios de pesquisa Fluxo do Matt Pocock, Sete upgrades do Hermes, Cinco dicas NetworkChuck, Trilha de cursos de IA 2027, Nova contabilidade Agilize, Contrato social e riscos, Blindagem do contrato social.
+- Claude outputs: Alligare_1a_Alteracao_Contratual_Consolidada_v2.docx. Contém CPFs; excluída do Git no .gitignore, fica só neste PC.
+
+## [2026-11-30] update | Instalação n8n + Hermes + Claude
+- cronograma-n8n-hermes recebeu a seção "Instalação e hacks" (arquitetura, 12 passos, regras de MCP, 8 hacks ligados ao Business Plan). Documento completo no Claude Docs.
+
+## [2026-12-10] create | Base técnica Alligare: primeira página
+- Criada a pasta conhecimento/ (uma página por área técnica: rede, CFTV/alarme, acesso, automação, som e cinema, energia, infraestrutura).
+- Página criada: conhecimento/energia (a partir do projeto Carlos Augusto e de datasheets Deye, Pratyc e Proauto). Aguarda revisão do Adleniel.
