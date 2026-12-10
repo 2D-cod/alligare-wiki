@@ -17,7 +17,9 @@
 - Finanças pessoais (carro, financiamento) não entraram: pela regra do SCHEMA, ficam só no dossiê.
 - Números de custo/lucro marcados [A VALIDAR]. Lint não rodado (sem Python no PC nesta sessão).
 
-<<<<<<< HEAD
+## [2026-11-24] create | Guia rápido: como gravar na memória central
+- Cria ops/guia-como-gravar-na-memoria.md com os 3 níveis de gravação e o que não funciona.
+
 ## [2026-11-24] create | Pendências da obra da Karine
 - Página criada: cliente-karine (a partir de áudio do Adleniel; trechos do STT marcados "a confirmar").
 - Lint não rodado.
@@ -68,7 +70,7 @@
 ## [2026-12-10] create | Base técnica Alligare: primeira página
 - Criada a pasta conhecimento/ (uma página por área técnica: rede, CFTV/alarme, acesso, automação, som e cinema, energia, infraestrutura).
 - Página criada: conhecimento/energia (a partir do projeto Carlos Augusto e de datasheets Deye, Pratyc e Proauto). Aguarda revisão do Adleniel.
-=======
-## [2026-11-24] create | Guia rápido: como gravar na memória central
-- Cria ops/guia-como-gravar-na-memoria.md com os 3 níveis de gravação e o que não funciona.
->>>>>>> origin/main
+
+## [2026-12-10] update | Sincronização reativada
+- Obsidian Git configurado para commit-and-sync e pull a cada 10 min e pull ao abrir.
+- O primeiro sync trouxe do GitHub a página ops/guia-como-gravar-na-memoria (de 24/11) e gerou conflito em index.md e log.md; resolvido mantendo as duas versões.

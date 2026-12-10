@@ -1,28 +1,19 @@
 # Wiki Index
 
 > Catálogo. Toda página listada com uma linha. Leia este arquivo primeiro.
-<<<<<<< HEAD
-> Last updated: 2026-12-10 | Total pages: 38
+> Last updated: 2026-12-10 | Total pages: 39
 
 ## Entities
 - [[cliente-karine]] - Cliente Karine: o que falta para entregar em 28/11 (tela do cinema, cenários de automação, rede UniFi, som da sala, teste dos inversores)
-=======
-> Last updated: 2026-11-24 | Total pages: 27
-
-## Entities
->>>>>>> origin/main
 - [[cliente-cristiano-ayres]] - Cliente Cristiano Ayres: proposta de segurança Inteligente + Face ID, R$ 162 mil até 28/11/2026, escopo, custos e pendências
 - [[alligare]] - Alligare: Integradora de infraestrutura de TI, segurança eletrônica e automação . Sócios: Adleniel 45%, Anderson 45%, Jé
 - [[hermes-no-vault]] - Hermes e as conexões do vault: Hermes Agent no desktop do Adleniel, perfil default. Conexões em 2026-11-23:
 - [[paperclip]] - Paperclip: Meta-harness open source para orquestrar agentes como empresa . Roda na porta 3100; instalação por 2 comandos 
 
 ## Concepts
-<<<<<<< HEAD
 - [[contrato-social-alligare]] - Contrato social: 1ª alteração (45/45/10, Jéssica com preferenciais sem voto), brechas fechadas na v2 e pendências antes de assinar
 - [[alinhar-antes-de-delegar]] - Fluxo do Matt Pocock aplicado: sabatina, glossário, decisões, sessões curtas e revisão mensal
 - [[energia-continua]] - Energia Contínua: serviço de baterias residenciais, materiais prontos (filme, landing, PDF, YouTube) e regras de comunicação
-=======
->>>>>>> origin/main
 - [[business-plan-2027]] - Business Plan 2027: 3 prioridades, camadas de atenção, uso do seguro da van, gatilhos de freio e ritos
 - [[novas-frentes-alligare]] - Novas frentes: chalé/Construtech, China (Arthur), hub EV e monitoramento 24h, cada uma com teste e critério
 - [[propostas-smart-life]] - Propostas Smart Life: Nathalia, Pedro, July, Bia, Rodrigo, Alexsandro (escopo e condições)
@@ -52,7 +43,6 @@
 - [[audio-tv-wiim-arc]] - Áudio da TV para WiiM Amp por cabo de rede: ARC, óptico, VEX não serve, ALLC-E02, telão TB20 + Apple TV
 
 ## Ops
-<<<<<<< HEAD
 - [[reuniao-contabilidade-2026-11-30]] - Onboarding da Agilize Unique (30/11): o que foi prometido, pendências, alertas (PJ, anexo, DIFAL, IBS/CBS) e prazos
 - [[padrao-projeto-asana]] - Template de projeto no Asana: seções 00–10, entrega e aceite, Fora do Escopo e Aditivos, regras e atualização aos sábados
 - [[plano-atualizacao-asana-2026-11]] - Plano de atualização do Asana: diagnóstico de 28/11, prioridades dos 7 projetos e cronograma até 11/12
@@ -60,10 +50,7 @@
 - [[memoria-claude-para-hermes]] - Ponte de memória: Claude escreve no vault, Obsidian Git envia, Hermes puxa
 - [[youtube-energia-continua]] - Publicação do filme no YouTube: estado, configurações e passos após a verificação
 - [[alligare-skills-planejadas]] - Skills planejadas para a Alligare: proposta, follow-up, tabela de preços, relatório de obra, financeiro, ajuste de materiais e ajuste de orçamento PDF; atualizado em 29/11
-=======
 - [[guia-como-gravar-na-memoria]] - Como gravar na memória central: 3 níveis (celular, Claude Desktop, CLI), o que falar e o que não funciona.
-- [[alligare-skills-planejadas]] - Skills planejadas para a Alligare: Desenho segundo skills-como-licoes-codificadas: SKILL.md curto + scripts + lessons.md.
->>>>>>> origin/main
 - [[cadencia-semanal]] - Cadência: o que roda sozinho: Tarefas agendadas no Hermes . Regra: nada de relatório longo sem decisão no fim.
 - [[equipe-de-agentes-alligare]] - Equipe de agentes da Alligare (proposta): Inspirada em meta-harness-empresa-de-agentes, mas leve: papéis = skills + tarefas agendadas no próprio Hermes,
 - [[estado-das-ferramentas]] - Estado das ferramentas (inventário): | Ferramenta | Estado | Observação |
