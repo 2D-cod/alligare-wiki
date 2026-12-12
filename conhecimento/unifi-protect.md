@@ -12,6 +12,8 @@ confidence: medium
 
 Conhecimento de configuração do UniFi Protect para as obras da Alligare. Primeiro uso prático: [[plano-cristiano-unifi]]. Energia/nobreak do rack: [[energia]].
 
+**Ver também:** reconhecimento e AI Key/AI Port → [[unifi-ai-reconhecimento]]; G6 PTZ e UNVR G2 → [[unifi-ptz-e-nvr-g2]]; projeto Bienal (versão acima) → [[plano-bienal-unifi]].
+
 ## Mapa de versões (conferir a versão do console antes de prometer recurso)
 
 - **7.2** — Evidence System (hash de autenticidade + evidence.ui.com), marca d'água visível, chain of custody no Case Manager, ONVIF Profile S, detecção de EPI (PPE), **second-stage verification** (reanalisa detecção <80%, precisa AI Key).

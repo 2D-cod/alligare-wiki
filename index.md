@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Catálogo. Toda página listada com uma linha. Leia este arquivo primeiro.
-> Last updated: 2026-12-11 | Total pages: 41
+> Last updated: 2026-12-11 | Total pages: 44
 
 ## Entities
 - [[cliente-karine]] - Cliente Karine: o que falta para entregar em 28/11 (tela do cinema, cenários de automação, rede UniFi, som da sala, teste dos inversores)
@@ -35,7 +35,10 @@
 ## Conhecimento técnico
 - [[energia]] - Energia: padrão Deye/bateria/solar, regras de telha metálica, cabo CC, string box, erros e checklists de pedido e vistoria
 - [[unifi-protect]] - UniFi Protect: configuração, Alarm Manager, câmeras, zonas, AI Key (o que precisa), Viewport (limite 16), limites do UNVR, VLAN e mapa de versões 7.2/7.3/8.0
-- [[plano-cristiano-unifi]] - Plano passo a passo de configuração UniFi do Cristiano: VLAN de segurança, adoção no UNVR, câmeras, 4 Viewports, Alarm Manager das 2 barreiras, G6 Entry/Access/Face ID; com os 3 pontos a decidir antes
+- [[plano-cristiano-unifi]] - Plano passo a passo de configuração UniFi do Cristiano: VLAN de segurança, adoção no UNVR, câmeras, 4 Viewports, Alarm Manager do perímetro armado, G6 Entry/Access/Face ID
+- [[unifi-ai-reconhecimento]] - AI Key x AI Port e reconhecimento: o que precisa de quê (G6 nativo, G4/G5 precisam AI Key/Port), preços, 7.2 (PPE, second-stage, Evidence, Case Manager, ReID)
+- [[unifi-ptz-e-nvr-g2]] - G6 PTZ (dupla lente 4K, zoom 10×, auto-tracking, patrol) e UNVR G2 (Edge AI embutido, ReID e busca sem AI Key, viewport interno 16 streams)
+- [[plano-bienal-unifi]] - Bienal SP (Ricardo Bellucci): abordagem CFTV IA/UniFi da versão acima (reconhecimento, PTZ, UNVR G2), diferenças p/ o Cristiano e o que falta de escopo
 
 ## Comparisons
 - [[nod-n8n-hermes]] - Nod x n8n x Hermes: Nod não substitui o n8n, concorre com o Hermes; decisão de 2026-11-28

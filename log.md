@@ -80,3 +80,8 @@
 - Validado contra help.ui.com: limites do UNVR (30 em 2K / 18 em 4K), AI Key exigido p/ rosto-placa em G4/G5 e busca por atributo.
 - Páginas criadas: unifi-protect (conhecimento), plano-cristiano-unifi (passo a passo da obra). Total 41.
 - 3 pontos abertos p/ decidir: versão do firmware, AI Key p/ rosto no perímetro, retenção com 16 TB disco único.
+
+## [2026-12-11] ingest | UniFi: AI Key/Port, G6 PTZ, UNVR G2 + abordagem Bienal
+- Transcritos +4 vídeos (AI Key vs AI Port, Protect 7.2 AI Key Features, G6 PTZ, UNVR G2).
+- Páginas novas: unifi-ai-reconhecimento, unifi-ptz-e-nvr-g2, plano-bienal-unifi. Links cruzados a partir de unifi-protect. Total 44.
+- Corrigido plano-cristiano-unifi: escopo confirmado = G5 só detecta pessoa (armado) e dispara central UniFi; G6 só registram; sem AI Key. PTZ = upgrade futuro (só cabo).
