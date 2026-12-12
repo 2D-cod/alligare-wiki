@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Catálogo. Toda página listada com uma linha. Leia este arquivo primeiro.
-> Last updated: 2026-12-11 | Total pages: 44
+> Last updated: 2026-12-12 | Total pages: 44 (+13 rascunhos e propostas aguardando revisão)
 
 ## Entities
 - [[cliente-karine]] - Cliente Karine: o que falta para entregar em 28/11 (tela do cinema, cenários de automação, rede UniFi, som da sala, teste dos inversores)
@@ -39,6 +39,26 @@
 - [[unifi-ai-reconhecimento]] - AI Key x AI Port e reconhecimento: o que precisa de quê (G6 nativo, G4/G5 precisam AI Key/Port), preços, 7.2 (PPE, second-stage, Evidence, Case Manager, ReID)
 - [[unifi-ptz-e-nvr-g2]] - G6 PTZ (dupla lente 4K, zoom 10×, auto-tracking, patrol) e UNVR G2 (Edge AI embutido, ReID e busca sem AI Key, viewport interno 16 streams)
 - [[plano-bienal-unifi]] - Bienal SP (Ricardo Bellucci): abordagem CFTV IA/UniFi da versão acima (reconhecimento, PTZ, UNVR G2), diferenças p/ o Cristiano e o que falta de escopo
+
+## Rascunhos e propostas (aguardando ok do Adleniel)
+Rascunhos de página de área (conhecimento/propostas/):
+- [[rascunho-rede]] - Rede e Wi-Fi: padrão UniFi, limite 100 m, orçamento de PoE, VLANs, erros (switch sem PoE, Wi-Fi do Gilson) e checklists
+- [[rascunho-cftv-alarme]] - CFTV com IA e alarme: índice da área, retenção, estoque, NVR lotado, checklists; detalhe em unifi-protect
+- [[rascunho-som-cinema]] - Som e cinema: marcas por linha (a confirmar), ARC/WiiM, Denon 2026, tela, erros e checklists
+
+Propostas da pesquisa de 2026-12-12:
+- [[2026-12-12-unifi-protect-7-4-alarme]] - Protect 7.4: perfis Away/Night, walk-through, câmera dispara alarme, SIA DC-09 para monitoradora
+- [[2026-12-12-deye-12k-br-127-220]] - Deye SUN-12K-SG05LP1-BR-SM3 (127/220 V, 2L+N) como alternativa ao US sem estoque
+- [[2026-12-12-home-assistant-2026-12]] - Home Assistant: Cloud virou Link, HACS virou Marketplace, regra de atualização
+- [[2026-12-12-aneel-armazenamento]] - RN ANEEL 1.161/1.162/2026 e leilões de baterias: não muda o backup residencial
+- [[2026-12-12-denon-avr-2026]] - Denon AVR-S980H, X2900H e X3900H: escolha por linha a confirmar
+
+Fichas de cliente (clientes/, rascunho):
+- [[henrique-blecher]] - Henrique Blecher: Casa Henrique, ARKT, equipamentos a confirmar
+- [[karine]] - Karine: UniFi, cinema, WiiM/ARC, Somfy, inversores; pendências em cliente-karine
+- [[gilson]] - Gilson Alphaville: Living Now, Hikvision 30 câmeras, som, quadros no banco do solar
+- [[cristiano-ayres]] - Cristiano Ayres: UniFi Inteligente + Face ID, fora do escopo, candidato a monitoramento 24h
+- [[carlos-augusto]] - Carlos Augusto: Energia Contínua Porto Galo, 3× Deye 7,5 kW, 21 módulos, projeto modelo
 
 ## Comparisons
 - [[nod-n8n-hermes]] - Nod x n8n x Hermes: Nod não substitui o n8n, concorre com o Hermes; decisão de 2026-11-28

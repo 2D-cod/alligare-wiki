@@ -85,3 +85,14 @@
 - Transcritos +4 vídeos (AI Key vs AI Port, Protect 7.2 AI Key Features, G6 PTZ, UNVR G2).
 - Páginas novas: unifi-ai-reconhecimento, unifi-ptz-e-nvr-g2, plano-bienal-unifi. Links cruzados a partir de unifi-protect. Total 44.
 - Corrigido plano-cristiano-unifi: escopo confirmado = G5 só detecta pessoa (armado) e dispara central UniFi; G6 só registram; sem AI Key. PTZ = upgrade futuro (só cabo).
+
+## [2026-12-12] create | Rodada semanal da base técnica e radar
+- Rascunhos de área criados em conhecimento/propostas/: rascunho-rede, rascunho-cftv-alarme, rascunho-som-cinema. Faltam: controle-de-acesso, automacao, infraestrutura.
+- Propostas da pesquisa (5): unifi-protect-7-4-alarme, deye-12k-br-127-220, home-assistant-2026-12, aneel-armazenamento, denon-avr-2026.
+- Fichas de cliente (rascunho, 5): henrique-blecher, karine, gilson, cristiano-ayres, carlos-augusto. Faltam: Colégio Santo Agostinho, Duvivier, Márcio (Porto Galo), Leonardo Martins, Elane.
+- conhecimento/aprovados/ ainda não existe: nada a incorporar. Ajustes de site: só no primeiro domingo do mês.
+- Radar da semana (aguardando ok):
+  1. Cristiano Ayres — monitoramento 24h terceirizado (recorrente). Dor: saiu da ADT, casa com caseiro e prestadores circulando, relé já reservado. Solução: parceira de monitoramento recebendo o Protect por SIA DC-09 (7.4) ou relé + Alligare Care. Custo: mensalidade da monitoradora [A VALIDAR]; margem: gestão Alligare sobre o repasse [A DEFINIR]. Abordagem: "Seu alarme novo já sabe diferenciar gato de gente; falta alguém olhando quando você não está."
+  2. Gilson — Alligare Care + manutenção preventiva do banco de baterias que alimenta quadros e rack (recorrente) e 2º NVR (pontual). Pré-condição: fechar as pendências da obra antes de oferecer. Custo/margem [A VALIDAR].
+  3. Carlos Augusto — manutenção preventiva de energia semestral em área de maresia (recorrente). Custo: 1 visita técnica por semestre [A VALIDAR]; margem alta (serviço). Abordagem: "Projeto modelo também precisa de manutenção modelo: baterias e fixações perto do mar pedem inspeção a cada 6 meses."
+- Lint não rodado (sem terminal no PC nesta sessão).
