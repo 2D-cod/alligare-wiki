@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Catálogo. Toda página listada com uma linha. Leia este arquivo primeiro.
-> Last updated: 2026-12-10 | Total pages: 39
+> Last updated: 2026-12-11 | Total pages: 41
 
 ## Entities
 - [[cliente-karine]] - Cliente Karine: o que falta para entregar em 28/11 (tela do cinema, cenários de automação, rede UniFi, som da sala, teste dos inversores)
@@ -34,6 +34,8 @@
 
 ## Conhecimento técnico
 - [[energia]] - Energia: padrão Deye/bateria/solar, regras de telha metálica, cabo CC, string box, erros e checklists de pedido e vistoria
+- [[unifi-protect]] - UniFi Protect: configuração, Alarm Manager, câmeras, zonas, AI Key (o que precisa), Viewport (limite 16), limites do UNVR, VLAN e mapa de versões 7.2/7.3/8.0
+- [[plano-cristiano-unifi]] - Plano passo a passo de configuração UniFi do Cristiano: VLAN de segurança, adoção no UNVR, câmeras, 4 Viewports, Alarm Manager das 2 barreiras, G6 Entry/Access/Face ID; com os 3 pontos a decidir antes
 
 ## Comparisons
 - [[nod-n8n-hermes]] - Nod x n8n x Hermes: Nod não substitui o n8n, concorre com o Hermes; decisão de 2026-11-28

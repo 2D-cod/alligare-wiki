@@ -74,3 +74,9 @@
 ## [2026-12-10] update | Sincronização reativada
 - Obsidian Git configurado para commit-and-sync e pull a cada 10 min e pull ao abrir.
 - O primeiro sync trouxe do GitHub a página ops/guia-como-gravar-na-memoria (de 24/11) e gerou conflito em index.md e log.md; resolvido mantendo as duas versões.
+
+## [2026-12-11] ingest | Base técnica UniFi Protect + plano do Cristiano
+- Transcritos (STT) 6 vídeos UniFi (InsideWire): Setup Guide 2026, Alarm Manager, G6 Entry, AI Speaker, Protect 7.2 e 7.3; vídeo de venda da Alligare (2 barreiras).
+- Validado contra help.ui.com: limites do UNVR (30 em 2K / 18 em 4K), AI Key exigido p/ rosto-placa em G4/G5 e busca por atributo.
+- Páginas criadas: unifi-protect (conhecimento), plano-cristiano-unifi (passo a passo da obra). Total 41.
+- 3 pontos abertos p/ decidir: versão do firmware, AI Key p/ rosto no perímetro, retenção com 16 TB disco único.
